@@ -61,14 +61,19 @@ h1{text-align:center;font-size:43px;line-height:1.05;color:var(--navy);margin:10
 [contenteditable=true]:focus{background:#fff8df;outline:1px dashed var(--gold)}
 @media(max-width:900px){.bottom{grid-template-columns:1fr!important;gap:14px;margin:22px 8px 6px;align-items:center;justify-items:center}.signature,.signature-stack{width:100%;max-width:320px}.signature .electronic{margin-top:-6px;margin-bottom:6px;font-size:20px;white-space:normal}.brandmark{margin:4px auto;order:2}.signature-stack{order:3;gap:10px}.signature{order:1}.seal{margin:16px auto 0!important;transform:rotate(-2deg)}.signature-stack .sigperson .electronic{font-size:15px}.certificate{padding:26px 14px;min-height:0}.frame{inset:10px}h1{font-size:31px}.church{font-size:15px}.bodycopy{font-size:14px}.quote{font-size:14px;padding:10px}.bottom{grid-template-columns:1fr 90px 1fr;gap:8px;margin:24px 12px 10px}.brandmark-word{font-size:22px}.faith-cascade{width:105px;height:68px}.brandmark-caption{font-size:6px}.seal{position:relative;right:auto;top:auto;margin:10px 12px 0 auto;width:132px;min-height:72px}.seal-inner{padding:5px 3px}.seal-inner strong{font-size:20px}.seal-top{font-size:5px}.seal-main{font-size:8px}.seal-bottom{font-size:6px}.seal-year{font-size:7px}.name{font-size:23px}}
 @media print{body{padding:0;background:white}.toolbar,.hint,.note,.cardlabel{display:none!important}.sheet{width:100%;box-shadow:none}.certificate{min-height:190mm;page-break-after:always}.cardwrap{width:170mm;margin:10mm auto}.shine{display:none}@page{size:A4 portrait;margin:0}}
+
+.hero{max-width:1120px;margin:0 auto 18px;display:flex;justify-content:center}
+.hero img{display:block;width:100%;max-width:600px;height:auto;border-radius:14px;box-shadow:0 18px 48px #0b0b0c66;border:1px solid #3d2c11}
+@media(max-width:900px){.hero{margin-bottom:14px}.hero img{max-width:100%;border-radius:11px}}
+@media print{.hero{display:none}}
 </style>
 </head>
 <body>
+<div class="hero"><img src="assets/hero-ipd.gif" alt="Igreja Presença de Deus — autenticação de certificado IPD"></div>
 <div class="toolbar">
 <button onclick="window.print()">Imprimir / Salvar como PDF</button>
 
 </div>
-<p class="hint">Modelo único para os 36 voluntários. O nome fica em branco para preenchimento manual. Use “Imprimir / Salvar como PDF” para gerar as cópias. O brilho animado aparece na tela.</p>
 <section class="sheet">
 <div class="certificate">
 <div class="frame"></div><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
